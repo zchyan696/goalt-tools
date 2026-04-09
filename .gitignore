@@ -1,0 +1,6 @@
+dist/
+build/
+_scripts/
+__pycache__/
+*.spec
+*.exe
